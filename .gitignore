@@ -1,0 +1,12 @@
+.env
+node_modules
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+dist
+.vite
+*.egg-info
+.DS_Store
+htmlcov
+.coverage
